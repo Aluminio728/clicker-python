@@ -153,3 +153,5 @@ def on_mouse_down(button, pos):
                 count -= 7000
                 click = 4
                 animal.image = 'walrus'
+
+#hola lmao
